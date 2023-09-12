@@ -6,6 +6,6 @@ This is a _**weekly log**_ so there should be an entry _every week..._  (I'm lea
 (Image Credits CC [Wikinedia Commons](https://commons.wikimedia.org/wiki/File:New_York_City_night_skyline_by_500px_1.jpg))
 <!-- ![Text] (URL Address) -->
 
-![This is a picture of my cat Floyd :)] (https://github.com/andrewjordank/DSF_Fall2023/blob/main/Images/Floyd.jpg?raw=true)
+![This is a picture of my cat Floyd:)](https://github.com/andrewjordank/DSF_Fall2023/blob/main/Images/Floyd.jpg?raw=true)
 (Images Credits to me!)
 
