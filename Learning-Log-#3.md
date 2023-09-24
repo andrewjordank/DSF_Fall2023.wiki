@@ -4,10 +4,10 @@
 I am glad that when data science started to become more prominent they made guidelines to standardize best practices. As I generate more data in my research I will follow the FAIR guidelines. 
 
 ### Bud: 
-
+As someone who isn't too good at organizing their data, it will be hard to incorporate these practices. I'm glad to know that there are resources that can help me work on data organization. 
 
 ### Thorn: 
-While we did talk about open science and all these free and low-cost programs available we didn't touch on collaboration. Collaboration is a big part of open science. I am referring to collaboration between labs beyond just sharing research. Techniques, equipment, and protocols can also be shared.
+Making a data management plan will be challenging because as someone who doesn't know what the data will look like. This makes it hard to predict how I will need to store the data and the correct way to organize it. I will have to work on this going forward.
 
 ### Additional thoughts: 
-I took 2 medical ethics classes in undergrad and one in grad school. It is a really important topic and I'm glad we are bringing emphasis to these hard questions. 
+Typically I will always name my folders "Projectname_Stuff" and I need to get better at my folder organization.
